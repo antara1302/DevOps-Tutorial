@@ -31,5 +31,5 @@ What did you learn while building this project? What challenges did you face and
 
 ## Authors
 
-- [@antara](https://www.github.com/octokatherine)
+- [@antara1302](https://github.com/antara1302)
 
