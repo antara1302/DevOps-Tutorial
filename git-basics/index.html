@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Flower</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #e8f5e9;
+    }
+
+    .flower-container {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Flower Head */
+    .head {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 2;
+    }
+
+    /* Center of the flower */
+    .center {
+      width: 45px;
+      height: 45px;
+      background-color: #fbc02d;
+      border-radius: 50%;
+      z-index: 3;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Petals */
+    .petal {
+      position: absolute;
+      width: 45px;
+      height: 45px;
+      background-color: #ff7043;
+      border-radius: 50%;
+    }
+
+    .petal-1 { top: 5px; }
+    .petal-2 { bottom: 5px; }
+    .petal-3 { left: 5px; }
+    .petal-4 { right: 5px; }
+    .petal-5 { top: 15px; left: 15px; }
+    .petal-6 { top: 15px; right: 15px; }
+    .petal-7 { bottom: 15px; left: 15px; }
+    .petal-8 { bottom: 15px; right: 15px; }
+
+    /* Stem */
+    .stem {
+      width: 10px;
+      height: 150px;
+      background-color: #4caf50;
+      margin-top: -15px;
+      z-index: 1;
+    }
+
+    /* Leaves */
+    .leaf {
+      position: absolute;
+      width: 45px;
+      height: 25px;
+      background-color: #4caf50;
+      border-radius: 50% 0;
+      top: 160px;
+    }
+
+    .leaf-left {
+      left: 15px;
+      transform: rotate(-15deg);
+    }
+
+    .leaf-right {
+      right: 15px;
+      transform: scaleX(-1) rotate(-15deg);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="flower-container">
+    <div class="head">
+      <div class="center"></div>
+      <div class="petal petal-1"></div>
+      <div class="petal petal-2"></div>
+      <div class="petal petal-3"></div>
+      <div class="petal petal-4"></div>
+      <div class="petal petal-5"></div>
+      <div class="petal petal-6"></div>
+      <div class="petal petal-7"></div>
+      <div class="petal petal-8"></div>
+    </div>
+    <div class="stem"></div>
+    <div class="leaf leaf-left"></div>
+    <div class="leaf leaf-right"></div>
+  </div>
+
+</body>
+</html>
