@@ -1,1 +1,0 @@
-print("hello world from docker in python this is v2")
